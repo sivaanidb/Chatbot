@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Comic Sans MS", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  background-color: #f4f4f4;
+  padding-top: 40px;
+}
+
+.mainbox {
+  width: 400px;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.about {
+  background: #eef2ff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  height: 300px;
+  overflow-y: auto;
+  border: 2px solid #eee;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.message {
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  max-width: 85%;
+}
+
+.message.user-message {
+  border-radius: 6px;
+  background: #dbeafe;
+  color: #1e3a8a;
+  align-self: flex-end;
+  text-align: right;
+}
+
+.message.bot-message {
+  border-radius: 6px;
+  background: #f3f4f6; 
+  color: #111827;
+  justify-content: left;
+}
+
+.message-bar {
+  display: flex;
+  gap: 8px;
+}
+
+#user-input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#send-button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
